@@ -442,6 +442,8 @@ Bluetooth wearables connect over a reliable framed channel (automatic segmentati
 - The local service listens on the loopback address only and is unreachable from outside the device;
 - A permission-by-permission breakdown is in [docs/PERMISSIONS.md](docs/PERMISSIONS.md), and the full policy in [PRIVACY.md](PRIVACY.md).
 
+**Upgrading to Pro** is not buying a membership — it is giving Anultor stronger system capabilities through Shizuku or Root. Once enabled, a Pro badge appears in the top-right corner: you give me your trust, I give you a sense of ceremony.
+
 ---
 
 ## Plugin system
@@ -514,7 +516,7 @@ The application source code is not published in this repository. Anultor is clos
 
 - **Bug reports and feature requests**: [open an issue](https://github.com/AllyXplore/Anultor/issues/new/choose)
 - **Security issues**: report privately per [SECURITY.md](SECURITY.md), not in a public issue
-- **Community**: [QQ group](https://pd.qq.com/qqweb/qunpro/share?_wv=3&_wwv=128&appChannel=share&attaContentID=7824cc8ef7d54615a238e9f4ee7f38eb&biz=ka&businessType=5&from=246611&inviteCode=2LWrRnNgUhY&mainSourceId=qr_code&subSourceId=pic4&b=5)
+- **Community**: [Anultor community (QQ channel)](https://pd.qq.com/qqweb/qunpro/share?_wv=3&_wwv=128&appChannel=share&attaContentID=7824cc8ef7d54615a238e9f4ee7f38eb&biz=ka&businessType=5&from=246611&inviteCode=2LWrRnNgUhY&mainSourceId=qr_code&subSourceId=pic4&b=5) · [AllyXplore community (QQ channel)](https://pd.qq.com/qqweb/qunpro/share?_wv=3&_wwv=128&appChannel=share&attaContentID=dfbf283067164a39a0930c4206f94dd0&biz=ka&businessType=5&from=246611&inviteCode=2S5sLRC4fu8&mainSourceId=qr_code&subSourceId=pic4&b=5)
 - **Support scope**: [SUPPORT.md](SUPPORT.md)
 
 ---
@@ -525,6 +527,6 @@ Copyright (c) 2026 AllyXplore. All rights reserved.
 
 This software is provided "as is", without warranty of any kind. "Anultor" and "AllyXplore" are names created and used by the developer, and the rights in them belong to the developer; they may not be used for other products without permission. Read [LICENSE.md](LICENSE.md) before installing.
 
-*Anultor · respects privacy · maintained by Ax丶现 (AllyXplore)*
+*Anultor · maintained by Ax丶现 (AllyXplore)*
 
 Former names of Anultor during closed and open beta: Anulus, AxAIHub, AxAIBox.
