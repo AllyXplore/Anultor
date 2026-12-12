@@ -442,6 +442,8 @@ Anultor 把它做成了 28 个可点选的预置块，按场景 / 思考 / 执�
 - 本机服务只监听回环地址，设备外部无法访问；
 - 逐项权限说明见 [docs/PERMISSIONS.md](docs/PERMISSIONS.md)，完整政策见 [PRIVACY.md](PRIVACY.md)。
 
+**升级 Pro 版**不是购买会员，而是用 Shizuku 或 Root 给 Anultor 更强的系统能力。升级之后，右上角会出现 Pro 徽标——你给我信任，我送你仪式感。
+
 ---
 
 ## 插件体系
@@ -514,7 +516,7 @@ https://github.com/AllyXplore/Anultor/releases/latest
 
 - **缺陷报告与功能建议**：[提交 Issue](https://github.com/AllyXplore/Anultor/issues/new/choose)
 - **安全问题**：按 [SECURITY.md](SECURITY.md) 私下反馈，不要公开提交
-- **社区**：[QQ 群](https://pd.qq.com/qqweb/qunpro/share?_wv=3&_wwv=128&appChannel=share&attaContentID=7824cc8ef7d54615a238e9f4ee7f38eb&biz=ka&businessType=5&from=246611&inviteCode=2LWrRnNgUhY&mainSourceId=qr_code&subSourceId=pic4&b=5)
+- **社区**：[Anultor 官方社区（QQ 频道）](https://pd.qq.com/qqweb/qunpro/share?_wv=3&_wwv=128&appChannel=share&attaContentID=7824cc8ef7d54615a238e9f4ee7f38eb&biz=ka&businessType=5&from=246611&inviteCode=2LWrRnNgUhY&mainSourceId=qr_code&subSourceId=pic4&b=5) · [AllyXplore 官方社区（QQ 频道）](https://pd.qq.com/qqweb/qunpro/share?_wv=3&_wwv=128&appChannel=share&attaContentID=dfbf283067164a39a0930c4206f94dd0&biz=ka&businessType=5&from=246611&inviteCode=2S5sLRC4fu8&mainSourceId=qr_code&subSourceId=pic4&b=5)
 - **支持范围**：[SUPPORT.md](SUPPORT.md)
 
 ---
@@ -525,6 +527,6 @@ Copyright (c) 2026 AllyXplore. 保留所有权利。
 
 本软件"按现状"提供，不附带任何形式的担保。"Anultor"与"AllyXplore"为开发者独创并使用的名称，相关权益归开发者所有，未经许可不得用于其他产品。安装前请阅读 [LICENSE.md](LICENSE.md)。
 
-*Anultor · 尊重隐私 · 由 Ax丶现（AllyXplore）维护*
+*Anultor · 由 Ax丶现（AllyXplore）维护*
 
 Anultor 在内测和公测期的曾用名：Anulus、AxAIHub、AxAIBox。
